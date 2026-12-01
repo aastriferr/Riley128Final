@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECHO CHAMBER - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="settings.html">SETTINGS</a></li>
+        <li><a href="index.html">HOME ADD HOVER TO NAV</a></li>
+        <li><a href="review.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+
+    <h1><span id="textSquash">ECHO CHAMBER</span></h1>
+    <p>Where you're always right.</p>
+  </header>
+  <br><br>
+  <main>
+    <div class="add-box">
+      <p>Username:</p>
+      <input type="text" id="username" placeholder="Enter your username...">
+      <p>Post Content:</p>
+      <input type="text" id="textContent" placeholder="Tell us your thoughts...">
+      <button onclick="addItem()">POST</button>
+    </div>
+
+    <ul id="item-list"></ul>
+  </main>
+
+  <footer>
+    <p> Terrible Company &copy; 2026. All rights reserved. There is no way to contact us.
+      Everything posted to the website is owned by Terrible Company. Opening this website
+      is considered consent for this website to record all personal data. By opening this website,
+      you waive your right to sue, defame, slander or legally charge Echo Chamber and Terrible Company.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

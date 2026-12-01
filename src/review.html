@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECHO CHAMBER - Review</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="form.js" defer></script>
+</head>
+<body>
+  
+  <header>
+    <nav>
+      <ul>
+        <li><a href="settings.html">SETTINGS</a></li>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="review.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+
+    <h1><span id="textSquash">APP REVIEW</span></h1>
+    <p>Let us know how we're doing.</p>
+  </header>
+  <br><br>
+  <main>
+    <form id="review">
+      <label for="uName">Username:</label>
+      <input id="uName" type="text" placeholder="Enter your username..." required />
+      <p id="nameError" class="error"></p>
+      <br><br>
+    
+      <label for="email">Email:</label>
+      <input id="email" type="email" placeholder="you@example.com" required />
+      <p id="emailError" class="error"></p>
+      <br><br>
+
+      <label for="mainPage">Rate your experience on the main page, with 5 being satisfied:</label>
+      <select id="mainPage">
+          <option value="1">  1  </option>
+          <option value="2">  2  </option>
+          <option value="3">  3  </option>
+          <option value="4">  4  </option>
+          <option value="5">  5  </option>
+      </select>
+      <br><br><br>
+
+      <label for="settingsPage">Rate your experience on the main page, with 5 being satisfied:</label>
+      <select id="settingsPage">
+          <option value="1">  1  </option>
+          <option value="2">  2  </option>
+          <option value="3">  3  </option>
+          <option value="4">  4  </option>
+          <option value="5">  5  </option>
+      </select>
+      <br><br><br>
+
+      <label for="qandq">If you questions or concerns, explain here:</label>
+      <textarea id="qandq" rows="1" placeholder="Explain..."></textarea>
+      <br><br><br>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <section id="validation" class="success"></p>
+  </main>
+
+  <footer>
+    <p> Terrible Company &copy; 2026. All rights reserved. There is no way to contact us.
+      Everything posted to the website is owned by Terrible Company. Opening this website
+      is considered consent for this website to record all personal data. By opening this website,
+      you waive your right to sue, defame, slander or legally charge Echo Chamber and Terrible Company.
+    </p>
+  </footer>
+  
+</body>
+</html>
