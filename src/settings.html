@@ -5,6 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ECHO CHAMBER - Settings</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .lMode { background: rgb(202, 152, 26); color: #000; }
+    .lMode nav ul li {border-color: black; background-color: rgb(151, 112, 13);}
+    .lMode nav ul li a { color:#000;}
+    .lMode p { color: #000;}
+    .lMode button { background-color: #000; color: rgb(202, 152, 26);}
+    .lMode footer { background-color: rgb(151, 112, 13); border-color: #000;}
+    button { display: block; margin: 0 auto;}
+
+    .large { font-size: 180%;}
+
+
+  </style>
 </head>
 <body>
   <header>
@@ -21,7 +34,14 @@
   </header>
   <br><br>
   <main>
-    
+    <p>Light Mode:</p> 
+    <button id="swapMode">Light Mode</button>
+    <br>
+    <p>Font Size:</p>
+    <button id="largeSize">Large Size</button><br><br><br>
+    <button id="moneyTime">Donate to us!</button>
+    <p id="scammed"></p>
+    <p><sub>Note: All toggles will only work for this page. Additional subscription is required to unlock settings on all pages.</sub></p>
   </main>
 
   <footer>
@@ -33,5 +53,6 @@
   </footer>
 
   <script src="app.js"></script>
+  <script src="options.js"></script>
 </body>
 </html>
