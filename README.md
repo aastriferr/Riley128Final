@@ -1,3 +1,23 @@
+# Project Information
+**Application Name:** ECHO CHAMBER(Final Project)
+**Description:** ECHO CHAMBER is a simple social media site where 
+you are the only poster. You can create, edit, and delete posts, as
+well as submit a website review and change settings.
+**Additional Database Field:** I added a field that is 'post content',
+using the first field as an editable username field.
+**Features:** Users can create posts, edit username and post content,
+delete post content on the home page. On the review page, users can
+submit a review of the website. On the settings page, users can 
+customize the way the settings page looks, and donate money to the 
+page creator.
+**Netlify URL:** https://riley128final.netlify.app/
+**Known Issues:** The mobile version looks scuffed, but I figure that it
+will autosupply the scroll bar.
+
+
+
+
+
 # CRUD Starter
 **CISW 128 — Talamantes**
 
